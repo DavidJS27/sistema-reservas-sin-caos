@@ -7,6 +7,7 @@ class Reserva {
     }
 
     cancelarReserva() {
+        console.log("Cancelando reserva...");
         this.estado = "Cancelada";
     }
 }
